@@ -1,28 +1,28 @@
 # Hola, soy Alvaro
 
-Estudio Ingeniería Informática en UNIE y me estoy formando en ciberseguridad. Mientras tanto, programo las herramientas de mi propio negocio, [Squisita Pizzería](https://squisitapizzeria.es) (Valencia).
+Estudio Ingeniería Informática en UNIE y aprendo ciberseguridad montando mis propios proyectos en casa. Aquí los documento paso a paso, con los errores incluidos.
 
-Mis repositorios son privados porque trabajan con datos reales del negocio. Aquí cuento qué hay dentro.
+## Ciberseguridad
 
-## Proyectos
+### [Faro SOC](https://github.com/alvarovola/faro-soc)
 
-**Squisita Analytics** · en uso\
-Nació como proyecto de la universidad, que presenté con un compañero, y hoy lo uso en el negocio. Cada día saca las ventas del TPV por su API REST y las guarda en una base de datos propia, sin que yo toque nada. Con eso y el coste de cada ingrediente calcula qué margen deja cada producto, algo que el TPV no me enseñaba.\
-`Python` `PostgreSQL (Supabase)` `React` `GitHub Actions`
+Mi laboratorio, montado con equipos propios. Cada proyecto es una guía que puedes repetir en tu red.
 
-**Squisita Shop** · en desarrollo, funciona en entorno de pruebas\
-Tienda online para cobrar los pedidos con el TPV virtual del banco (Redsys) en lugar de pagar comisión por cada venta. Lo que más me ha enseñado es la parte de pagos: los datos de la tarjeta nunca pasan por mi servidor, un pedido solo se da por pagado cuando llega la confirmación firmada del banco, y si algo se cobra pero no llega a cocina, salta un aviso. Falta conectarla al TPV real y abrirla al público.\
-`Next.js` `TypeScript` `Redsys` `Playwright`
+**1. [Detección de intrusiones con Suricata](https://github.com/alvarovola/faro-soc/tree/main/01-suricata)** · terminado\
+Convertí un portátil viejo en un sensor, preparé tres reglas y lo ataqué desde Kali para ver si saltaban. Las tres detectaron su ataque. También cuento un falso positivo y cómo lo distinguí de un ataque real.\
+`Suricata` `Nmap` `Hydra` `Linux`
 
-**Web de Squisita Pizzería** · [squisitapizzeria.es](https://squisitapizzeria.es)\
-Rehíce la web desde cero, con reservas directas, blog y trabajo de SEO y SEM. Las páginas se generan en HTML estático para que carguen rápido y Google las lea bien, y lleva cabeceras de seguridad (CSP, HSTS).\
-`React` `TypeScript` `Vite` `Tailwind CSS`
+**2. Wazuh** · es el siguiente\
+Quiero reunir en un mismo sitio las alertas de Suricata y los registros de SSH, que en el primer proyecto comparé a mano.
 
-## Ahora mismo
+[![Nmap escanea el sensor desde Kali y Suricata genera las alertas](https://raw.githubusercontent.com/alvarovola/faro-soc/main/img/demo-escaneo.gif)](https://github.com/alvarovola/faro-soc/tree/main/01-suricata)
 
-- Certificado Cyber Security 101 de TryHackMe (diciembre de 2026)
-- Aprendiendo análisis de logs (SOC) y pentesting
-- 2.º curso de la carrera y alemán B1
+*Recreación animada con los comandos y las alertas de mi prueba.*
+
+## Otros proyectos
+
+- **Squisita Analytics:** panel de ventas, costes y márgenes que uso en mi negocio. Nació como proyecto de la universidad, que presenté con un compañero. [Demo con datos inventados](https://alvarovola.github.io/squisita-analytics-demo/) · [Código de la demo](https://github.com/alvarovola/squisita-analytics-demo)
+- **[squisitapizzeria.es](https://squisitapizzeria.es):** la web de mi pizzería, que rehíce desde cero con reservas directas.
 
 ## Contacto
 
