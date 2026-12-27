@@ -12,12 +12,12 @@ Mi laboratorio, montado con equipos propios. Cada proyecto es una guía que pued
 Convertí un portátil viejo en un sensor, preparé tres reglas y lo ataqué desde Kali para ver si saltaban. Las tres detectaron su ataque. También cuento un falso positivo y cómo lo distinguí de un ataque real.\
 `Suricata` `Nmap` `Hydra` `Linux`
 
-**2. Wazuh** · es el siguiente\
-Quiero reunir en un mismo sitio las alertas de Suricata y los registros de SSH, que en el primer proyecto comparé a mano.
-
 [![Nmap escanea el sensor desde Kali y Suricata genera las alertas](https://raw.githubusercontent.com/alvarovola/faro-soc/main/img/demo-escaneo.gif)](https://github.com/alvarovola/faro-soc/tree/main/01-suricata)
 
 *Recreación animada con los comandos y las alertas de mi prueba.*
+
+**2. Wazuh** · es el siguiente\
+Quiero reunir en un mismo sitio las alertas de Suricata y los registros de SSH, que en el primer proyecto comparé a mano.
 
 ## Otros proyectos
 
