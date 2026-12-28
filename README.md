@@ -21,7 +21,7 @@ Quiero reunir en un mismo sitio las alertas de Suricata y los registros de SSH, 
 
 ## Otros proyectos
 
-- **Squisita Analytics:** panel de ventas, costes y márgenes que uso en mi negocio. Nació como proyecto de la universidad, que presenté con un compañero. [Demo con datos inventados](https://alvarovola.github.io/squisita-analytics-demo/) · [Código de la demo](https://github.com/alvarovola/squisita-analytics-demo)
+- **Squisita Analytics:** panel de ventas, costes y márgenes que uso en mi negocio. Nació como proyecto de la universidad, que presenté con un compañero. [Demo con datos de prueba](https://alvarovola.github.io/squisita-analytics-demo/) · [Código de la demo](https://github.com/alvarovola/squisita-analytics-demo)
 - **[squisitapizzeria.es](https://squisitapizzeria.es):** la web de mi pizzería, que rehíce desde cero con reservas directas.
 
 ## Contacto
